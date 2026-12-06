@@ -33,7 +33,7 @@ Shanghai, China | 09/2009 – 07/2013
 **I. Research at GenAI Applied ML @ Scale AI**:
 
 I authored the following Scale Lab's research papers and blogposts:
-1. Leader & First-author of Scale AI's [AI4SCI benchmark](https://scaleapi-genai-ai4sci-benchmark--ai4sci-benchmark-web.us-east.modal.run/).
+1. Leader & First-author of Scale AI's [AI4SCI benchmark](https://labs.scale.com/ai4science/).
 2. First-author: ([Maintaining Benchmarks Against Increasingly Capable Agents: Detection and Remediation of Unearned Passes](https://arxiv.org/abs/2609.34262)).
 3. First-author and core developer of Scale AI's autopatcher, applied to [SWE-Bench-Pro V2](https://labs.scale.com/blog/swe-bench-pro-v2).
 4. Co-author of [Who Grades the Graders? Rethinking Verifier Design for Computer Use Agents](https://labs.scale.com/blog/verifier-design-for-cua) and core developer of Scale AI's autopatcher.
