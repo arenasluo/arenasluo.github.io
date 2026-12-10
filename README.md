@@ -136,4 +136,4 @@ Dopant diffusion in strained SiGe HBTs
 
 - CNMS User Awards, ORNL (2020, 2022, 2023)  
 - Molecular Foundry User Award, LBNL (2019)  
-- Gold Medal, China Adolescents Science and Technology Innovation Contest (CASTIC), 2006
+- Gold Medal, China Adolescents Science and Technology Innovation Contest (CASTIC), 2007
