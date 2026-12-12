@@ -108,7 +108,7 @@ Dopant diffusion in strained SiGe HBTs
 
 ---
 
-## 🎤 Conference Talks
+## 🎤 Selected Conference Talks
 
 1. “Electrically Tunable Brightness and Single Photon Purity in Multilayer GaSe.” — **CLEO (Conference on Lasers and Electro-Optics, Optical Society of America Annual Meeting), 2023**  
 2. "Voltage-controlled GaSe single photon emitters." — **APS (American Physical Society Annual Meeting), 2023**  
