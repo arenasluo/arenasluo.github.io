@@ -118,7 +118,7 @@ Dopant diffusion in strained SiGe HBTs
 
 ---
 
-## 💰 Funding
+## 💰 Selected Academic Funding
 
 - **NSF CAREER** – *Deciphering 2-Dimensional, Crystal-Mediated, Surface-Enhanced Raman Scattering for Quantitative Analysis*  
   [https://app.dimensions.ai/details/grant/grant.8966022](https://app.dimensions.ai/details/grant/grant.8966022)  
@@ -131,7 +131,7 @@ Dopant diffusion in strained SiGe HBTs
 
 ---
 
-## 🏅 Awards
+## 🏅 Selected Awards
 
 - CNMS User Awards, ORNL (2020, 2022, 2023)  
 - Molecular Foundry User Award, LBNL (2019)  
