@@ -52,21 +52,6 @@ Before Scale AI, I worked as a senior data engineer at ThinkCX (Now OpenSignal),
 
 ### Scale AI, USA · 10/2023 – Present
 
-**Timeline**
-
-| Date | Milestone |
-| --- | --- |
-| 10/2023 | Joined Scale AI as Queue Manager, leading STEM reasoning-data projects |
-| 03/2025 | AI Training Consultant: PhD-level STEM and research datasets |
-| 01/2026 | Applied ML Engineer, GenAI Applied ML |
-| 05/2026 | [HiL-Dynamics](https://labs.scale.com/blog/hil-dynamics) blog post (co-author) and HiL-Dynamics tool |
-| 09/2026 | [Who Grades the Graders?](https://labs.scale.com/blog/verifier-design-for-cua) verifier design for computer-use agents (co-author) |
-| 09/2026 | [SWE-Bench Pro V2](https://labs.scale.com/blog/swe-bench-pro-v2) refresh (contributor; AutoPatcher) |
-| 09/2026 | [Maintaining Benchmarks Against Increasingly Capable Agents](https://arxiv.org/abs/2609.34262) on arXiv (first author) |
-| 12/2026 | Moved to Enterprise ML as Applied ML Engineer |
-| 12/2026 | [AI4Sci-Bench](https://arxiv.org/abs/2612.13502) on arXiv, with public [GitHub](https://github.com/scaleapi/ai4sci-benchmark-public) and [Hugging Face](https://huggingface.co/datasets/ScaleAI/AI4SCI-bench) releases (co-first and corresponding author) |
-| 12/2026 | [FEAL: The First Exam for Agentic Laboratories](https://arxiv.org/abs/2612.25628) on arXiv (co-author) |
-
 **Applied ML Engineer, Enterprise ML** · 12/2026 – Present
 
 **Applied ML Engineer, GenAI Applied ML** · 01/2026 – 11/2026  
