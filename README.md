@@ -70,11 +70,11 @@ Develop PhD-level STEM and research datasets for training LLMs on rigorous scien
 **Queue Manager** · 10/2023 – 03/2025  
 Led multiple STEM reasoning-data projects.
 
-### ThinkCX Inc., Vancouver, BC, Canada · 02/2023 – 12/2024
+### ThinkCX Inc. (Acquired by OpenSignal), Vancouver, BC, Canada · 02/2023 – 12/2024
 **Data Scientist / Data Engineer (AWS Certified)**  
 Designed and built a population-wide wireless churn prediction solution.
 
-### Signify (Philips Lighting) Research North America, Burlington, MA, USA · 05/2022 – 08/2022
+### Philips Lighting (Now Signify) Research North America, Burlington, MA, USA · 05/2022 – 08/2022
 **Machine Learning Research Intern**
 - Analyzed daily IoT data from a luxury hotel in Singapore to understand guest behavior, for the Philips Dynalite building-management system.
 - Built a Python package for the Dynalite service package. It passed internal and external review and was delivered to stakeholders.
