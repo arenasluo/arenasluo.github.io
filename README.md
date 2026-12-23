@@ -70,7 +70,7 @@ Develop PhD-level STEM and research datasets for training LLMs on rigorous scien
 Led multiple STEM reasoning-data projects.
 
 ### ThinkCX Inc. (Acquired by OpenSignal), Vancouver, BC, Canada · 02/2023 – 12/2024
-**Data Scientist / Data Engineer (AWS Certified)**  
+**Senior Data Engineer (AWS Certified)**  
 Designed and built a population-wide wireless churn prediction solution.
 
 ### Philips Lighting (Now Signify) Research North America, Burlington, MA, USA · 05/2022 – 08/2022
