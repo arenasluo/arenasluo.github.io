@@ -24,7 +24,7 @@ Before moving into AI, I earned a Ph.D. in Physical Chemistry at Boston Universi
 ## Selected Research and Engineering Projects
 
 ### AI4Sci-Bench: End-to-End Science Tasks for AI Agents
-*Research lead · Co-first and corresponding author* · [Paper](https://arxiv.org/abs/2612.13502) · [Project page](https://labs.scale.com/ai4science/)
+*Research lead · Co-first and corresponding author* · [Paper](https://arxiv.org/abs/2612.13502) · [Project page](https://labs.scale.com/ai4science/) · [GitHub](https://github.com/scaleapi/ai4sci-benchmark-public) · [Dataset (Hugging Face)](https://huggingface.co/datasets/ScaleAI/AI4SCI-bench) · [Hugging Face Space](https://huggingface.co/spaces/ScaleAI/AI4SCI-bench)
 - Led a benchmark of 100 end-to-end research analyses, built with scientists and principal investigators from more than 10 universities, institutes and national laboratories.
 - The tasks span six fields: life sciences, chemistry and materials, clinical and population health, physics, mathematics and neuroscience.
 - Agents work from each group's own raw inputs and software. A verifier reruns the agent's code and compares the outputs with sealed, expert-validated references.
@@ -51,6 +51,20 @@ Before moving into AI, I earned a Ph.D. in Physical Chemistry at Boston Universi
 ## Professional Experience
 
 ### Scale AI, USA · 10/2023 – Present
+
+**Timeline**
+
+| Date | Milestone |
+| --- | --- |
+| 10/2023 | Joined Scale AI as Queue Manager, leading STEM reasoning-data projects |
+| 03/2025 | AI Training Consultant: PhD-level STEM and research datasets |
+| 01/2026 | Applied ML Engineer, GenAI Applied ML |
+| 05/2026 | [HiL-Dynamics](https://labs.scale.com/blog/hil-dynamics) blog post (co-author) and HiL-Dynamics tool |
+| 09/2026 | [Who Grades the Graders?](https://labs.scale.com/blog/verifier-design-for-cua) verifier design for computer-use agents (co-author) |
+| 09/2026 | [SWE-Bench Pro V2](https://labs.scale.com/blog/swe-bench-pro-v2) refresh (contributor; AutoPatcher) |
+| 09/2026 | [Maintaining Benchmarks Against Increasingly Capable Agents](https://arxiv.org/abs/2609.34262) on arXiv (first author) |
+| 12/2026 | [AI4Sci-Bench](https://arxiv.org/abs/2612.13502) on arXiv, with public [GitHub](https://github.com/scaleapi/ai4sci-benchmark-public) and [Hugging Face](https://huggingface.co/datasets/ScaleAI/AI4SCI-bench) releases (co-first and corresponding author) |
+| 12/2026 | [FEAL: The First Exam for Agentic Laboratories](https://arxiv.org/abs/2612.25628) on arXiv (co-author) |
 
 **Applied ML Engineer, GenAI Applied ML** · 01/2026 – Present  
 Research and engineering on agent evaluation, data-quality evaluation, failure-mode analysis and autonomous quality control. In addition to the projects above:
