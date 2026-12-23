@@ -17,8 +17,7 @@ My work spans three areas:
 - **Agent evaluation and benchmark integrity:** process verification, reward-hacking detection and benchmark repair.
 - **Reliable AI in production:** automated quality control, failure-mode analysis and data-quality evaluation at scale.
 
-My path into AI grew out of my science. During my Ph.D. in Physical Chemistry at Boston University, I studied 2D materials, optical spectroscopy and quantum emitters with both experiments and theory, and was a visiting researcher at Oak Ridge National Laboratory. To analyze large volumes of spectra, I built SpecSmartDecov, a package for automated high-throughput spectral analysis. In 2022, while still in my Ph.D., I was a machine learning research intern at Signify (Philips Lighting) Research North America. As I finished my Ph.D., I moved into data science and data engineering at ThinkCX, then joined Scale AI in 2023 to work on STEM reasoning data for LLMs. In 2024 I began an M.S. in Computer Science (AI) at Georgia Tech alongside that work. AI4Sci-Bench brings these threads together: scientific judgment applied to testing whether AI agents can do real research.
-
+Before Scale AI, I worked a data engineer at ThinkCX (Now OpenSignal), building time-series prediction products and data pipelines, and as a machine learning research intern at Philips Lighting (Now Signify) Research North America. I earned a Ph.D. in Physical Chemistry at Boston University, where I studied optical spectroscopy, quantum emitters and density function theory (DFT) simulations, and was a visiting researcher at Oak Ridge National Laboratory.
 ---
 
 ## Selected Research and Engineering Projects
