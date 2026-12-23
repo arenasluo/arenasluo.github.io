@@ -69,7 +69,7 @@ Develop PhD-level STEM and research datasets for training LLMs on rigorous scien
 **Queue Manager** · 10/2023 – 03/2025  
 Led multiple STEM reasoning-data projects.
 
-### ThinkCX Inc. (Acquired by OpenSignal), Vancouver, BC, Canada · 02/2023 – 12/2024
+### ThinkCX (Acquired by OpenSignal), Vancouver, BC, Canada · 02/2023 – 12/2024
 **Senior Data Engineer (AWS Certified)**  
 Designed and built a population-wide wireless churn prediction solution.
 
