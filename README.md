@@ -1,138 +1,155 @@
-# Weijun Luo, PhD
+# Weijun Luo, Ph.D.
 
-📍 Toronto, ON, Canada  
-🔗 [GitHub](https://github.com/arenasluo) | [ORCID](https://orcid.org/0000-0002-6048-5164) | [Google Scholar](https://scholar.google.ca/citations?user=-ws6WvsAAAAJ&hl=en) |  [Linkedin](https://www.linkedin.com/in/weijun-eric-luo/)
+**Applied ML Engineer, Scale AI** · AI for Science · Agent Evaluation · AI Reliability  
+Toronto, ON, Canada
 
----
-
-## 🎓 Education
-
-**Georgia Institute of Technology**  
-*M.Sc., Computer Science (Artificial Intellgence Track)*  
-Atlanta, GA, USA | 09/2024 – 08/2026
-
-**Boston University**  
-*Ph.D., Physical Chemistry*  
-Boston, MA, USA | 09/2017 – 05/2023
-
-**University of British Columbia**  
-*M.A.Sc, Materials Engineering*  
-Vancouver, BC, Canada | 01/2015 – 05/2017
-
-**Fudan University**  
-*B.Sc, Applied Physics*  
-Shanghai, China | 09/2009 – 07/2013
-
+[GitHub](https://github.com/arenasluo) · [Google Scholar](https://scholar.google.ca/citations?user=-ws6WvsAAAAJ&hl=en) · [ORCID](https://orcid.org/0000-0002-6048-5164) · [LinkedIn](https://www.linkedin.com/in/weijun-eric-luo/)
 
 ---
 
-## 💼 Work Experience
-**Scale AI, USA.**  
-*Applied ML Engineer* — 01/2026 – Present  
+## About
 
-**I. Research at GenAI Applied ML @ Scale AI**:
+I am an Applied ML Engineer at Scale AI. I build benchmarks, verifiers and evaluation infrastructure that test whether frontier AI agents can do real scientific and professional work, and whether their reported results were actually earned.
 
-I authored the following Scale Lab's research papers and blogposts:
-1. Leader & First-author of Scale AI's [AI4SCI benchmark](https://labs.scale.com/ai4science/).
-2. First-author: ([Maintaining Benchmarks Against Increasingly Capable Agents: Detection and Remediation of Unearned Passes](https://arxiv.org/abs/2609.34262)).
-3. First-author and core developer of Scale AI's autopatcher, applied to [SWE-Bench-Pro V2](https://labs.scale.com/blog/swe-bench-pro-v2).
-4. Co-author of [Who Grades the Graders? Rethinking Verifier Design for Computer Use Agents](https://labs.scale.com/blog/verifier-design-for-cua) and core developer of Scale AI's autopatcher.
-5. [HiL-Dynamics: Understanding Agents That Don’t Know What They Don’t Know](https://labs.scale.com/blog/hil-dynamics). I developed [HiL-Dynamics tool](https://github.com/melfeki-11/HiL-Dynamics)
+My work spans three areas:
 
-**II. Product development at GenAI Applied ML @ Scale AI**
+- **AI for scientific discovery:** end-to-end research tasks, built with domain scientists, that agents must solve from raw data.
+- **Agent evaluation and benchmark integrity:** process verification, reward-hacking detection and benchmark repair.
+- **Reliable AI in production:** automated quality control, failure-mode analysis and data-quality evaluation at scale.
 
-At Scale AI's GenAI org and Applied ML team, I primarily focus on data quality eval, failure model analysis, and scale up for autonomous quality control. The followings are the projects that I led and completed. 
-
-1. Developed automate-hillclimb package for automated optimization of quality checks against production data; Led real-time / post-completion checks development and training
-
-2. Devleoped Video-OCR package for OCR+LLM transcription of text from videos
-
-3. Built end-to-end pipeline for evaluating contributor justification quality for universe generation.
-
-4. Developed a container-free pipeline for running SWE-Bench Pro tasks with Mini-SWE-Agent: collecting agentic trajectories, and evaluating them with LLM judge via Inspect AI, including a Streamlite web app with background job execution, live trajectory streaming, and job history tracking.
-
-5. Built Hil-Dynamics (https://github.com/melfeki-11/HiL-Dynamics; https://arxiv.org/abs/2604.09408): it measures how frontier agents behave when a task is underspecified.
-
-6. Major developer of Scale's Lighthouse / Insights platform for benchmark and delivery data analysis and insights generation: led the development of failure mode analysis.
-
-7. Major developer of AgenticDq platform for on-demand and automated generation of quality checks for production queues.
-
-8. Built an in-house package for enterprise data anonymization and redaction.
-
-9. First-author and core developer of Process-verifier / Reward-hacking measurement tool (Manuscript ready for submission).
-
-10. Builder of E2E autopatcher for benchmark loopholes/hackable surfaces and production data for delivery
-
-**Scale AI, USA.**  
-*AI Training Consultant* — 03/2025 – Present  
-Develop PhD-level STEM / research datasets to advance next-generation LLMs that can drive rigorous, high-impact scientific discovery.
-
-**Scale AI, USA.**  
-*Queue Manager* — 10/2023 – 03/2025  
-Project lead for multiple reasoning projects in STEM fields
-
-**ThinkCX Inc. (Vancouver, BC, Canada)**  
-*Data Scientist / Data Engineer (AWS Certified)* — 02/2023 – 12/2024  
-Designed and developed a population-wide wireless churning solution
-
-**Signify (Philips Lighting) Research North America. (Burlington, MA, USA)**  
-*Machine Learning Research Intern* — 05/2022 – 08/2022
-
-**Boston University. (Boston, MA, USA)**  
-*Research Fellow* — 09/2017 – 03/2023  
-1. Published six first-author research articles with average IF = 11; 
-2. Developed **SpecSmartDecov**: An Automated Highthroughput Optial Spectra Analysis Matlab Package
-
-**Oak Ridge National Laboratory (Oakridge, TN, USA)**  
-*Visiting Researcher, CNMS* — 10/2021 – 11/2022
-
-**University of British Columbia. (Vancouver, BC, Canada)**  
-*Research Assistant* — 01/2015 – 04/2017  
-Dopant diffusion in strained SiGe HBTs
+Before moving into AI, I earned a Ph.D. in Physical Chemistry at Boston University, where I studied 2D materials, optical spectroscopy and quantum emitters. I was also a visiting researcher at Oak Ridge National Laboratory.
 
 ---
 
-## 📚 Selected Publications
-1. **Weijun Luo**, et al. *"AI4Sci-Bench: End-To-End Science Tasks for AI Agents"* https://arxiv.org/abs/2612.13502.
-2. **Weijun Luo**, et al. *"Maintaining Benchmarks Against Increasingly Capable Agents: Detection and Remediation of Unearned Passes"* https://arxiv.org/abs/2609.34262.
-3. **Weijun Luo**, et al. *"Improving Strain-localized GaSe Single Photon Emitters with Electrical Doping."* Nano Letters 23, no. 21 (2023): 9740–9747. (IF=11)  
-4. **Weijun Luo**, et al. *"Improving Strain-localized GaSe Single Photon Emitters with Electrical Doping."* Nano Letters 23, no. 21 (2023): 9740–9747. (IF=11)  
-5. **Weijun Luo**, et al. *"Imaging Strain-Localized Single-Photon Emitters in Layered GaSe below the Diffraction Limit."* ACS Nano (2023). (IF=18)  
-6. **Weijun Luo**, et al. *"Deterministic Localization of Strain-Induced Single-Photon Emitters in Multilayer GaSe."* ACS Photonics 10, no. 8 (2023): 2530–2539. (IF=7)  
-7. Tan, Qishuo, **Weijun Luo**, et al. *"Charge-transfer-enhanced d–d emission in antiferromagnetic NiPS3."* Applied Physics Reviews 9, no. 4 (2022): 041406. (IF=19)  
-8. Chen, Zhuofa*, **Weijun Luo***, et al. *"Charge Separation in Monolayer WSe2 by Strain Engineering: Implications for Strain-Induced Diode Action."* ACS Applied Nano Materials 5, no. 10 (2022): 15095–15101. (*: equal contribution) (IF=7)  
-9. **Weijun Luo**, et al. *"Excitation-Dependent Anisotropic Raman Response of Atomically Thin Pentagonal PdSe2."* ACS Physical Chemistry Au 2, no. 6 (2022): 482–489. (IF=3)  
-10. **Weijun Luo**, et al. *"Anisotropic phonon response of few‐layer PdSe2 under uniaxial strain."* Advanced Functional Materials 30, no. 35 (2020): 2003215. (IF=20)  
-11. Tianshu Li, **Weijun Luo**, et al. *"Probing the domain architecture in 2D α‐Mo2C via polarized Raman spectroscopy."* Advanced Materials 31, no. 8 (2019): 1807160. (IF=30)  
-12. **Weijun Luo**, et al. *"Thermal sublimation: a scalable and controllable thinning method for the fabrication of few-layer black phosphorus."* Nanotechnology 28, no. 28 (2017): 285301. (IF=4)
+## Selected Research and Engineering Projects
+
+### AI4Sci-Bench: End-to-End Science Tasks for AI Agents
+*Research lead · Co-first and corresponding author* · [Paper](https://arxiv.org/abs/2612.13502) · [Project page](https://labs.scale.com/ai4science/)
+- Led a benchmark of 100 end-to-end research analyses, built with scientists and principal investigators from more than 10 universities, institutes and national laboratories.
+- The tasks span six fields: life sciences, chemistry and materials, clinical and population health, physics, mathematics and neuroscience.
+- Agents work from each group's own raw inputs and software. A verifier reruns the agent's code and compares the outputs with sealed, expert-validated references.
+- Of seven frontier models, the best passes 24.3% of single attempts. In two cases, agents produced results the contributing experts did not have. One of them corrected an expert reference, which was replaced after we reproduced it.
+
+### Detecting and Remediating Unearned Passes in Agentic Benchmarks
+*First author; core developer of the process verifier and reward-hacking measurement tool* · [Paper](https://arxiv.org/abs/2609.34262)
+- Built a process-verification framework that audits passing agent trajectories. It separates evidenced reward hacking from verifier weakness and pinpoints the exploitable surfaces to repair.
+- Applied it to 3,810 passing trajectories from 29 model-benchmark cohorts.
+- Developed a remediation method: minimal patches, exploit replay and fresh agent evaluation, auditing new passes under the original standard.
+
+### AutoPatcher: Automated Benchmark Repair
+*Designer and core developer*
+- Built an end-to-end system that finds and patches loopholes and hackable surfaces in benchmarks and in production delivery data.
+- Applied it to the [SWE-Bench Pro V2](https://labs.scale.com/blog/swe-bench-pro-v2) refresh (acknowledged contributor).
+
+### Agent Behavior and Verifier Design
+- **HiL-Dynamics** (co-author, [blog](https://labs.scale.com/blog/hil-dynamics)): developed the [HiL-Dynamics tool](https://github.com/melfeki-11/HiL-Dynamics), which analyzes how frontier agents behave when a task is underspecified.
+- **Who Grades the Graders? Rethinking Verifier Design for Computer Use Agents** (co-author, [blog](https://labs.scale.com/blog/verifier-design-for-cua)).
+- **FEAL: The First Exam for Agentic Laboratories** (co-author, [paper](https://arxiv.org/abs/2612.25628)).
 
 ---
 
-## 🎤 Selected Conference Talks
+## Professional Experience
 
-1. “Electrically Tunable Brightness and Single Photon Purity in Multilayer GaSe.” — **CLEO (Conference on Lasers and Electro-Optics, Optical Society of America Annual Meeting), 2023**  
-2. "Voltage-controlled GaSe single photon emitters." — **APS (American Physical Society Annual Meeting), 2023**  
-3. “Near-deterministic generation of defect-related emitters in GaSe.” — **APS, 2022**  
-4. "Probe the anisotropic Raman response of atomically-thin pentagonal PdSe2 with 13 excitation wavelengths." — **ACS (American Chemical Society Annual Meeting), 2022**  
-5. “Thermal sublimation: a scalable and controllable thinning method for the fabrication of few-layer black phosphorus.” — **MRS (Materials Research Society Annual Meeting), 2016**
+### Scale AI, USA · 10/2023 – Present
+
+**Applied ML Engineer, GenAI Applied ML** · 01/2026 – Present  
+Research and engineering on agent evaluation, data-quality evaluation, failure-mode analysis and autonomous quality control. In addition to the projects above:
+- **Lighthouse / Insights platform:** major developer of Scale's platform for benchmark and delivery-data analysis; led failure-mode analysis.
+- **AgenticDQ:** major developer of a platform that generates quality checks for production queues, on demand and automatically.
+- **automate-hillclimb:** built a package that automatically optimizes quality checks against production data; led development and training of real-time and post-completion checks.
+- **SWE-Bench Pro trajectory pipeline:** container-free pipeline that runs SWE-Bench Pro tasks with Mini-SWE-Agent and grades the trajectories with an LLM judge via Inspect AI. It includes a Streamlit app with background jobs, live trajectory streaming and job history.
+- **Video-OCR:** package combining OCR and LLMs to transcribe text from video.
+- **Justification-quality evaluation:** end-to-end pipeline that scores contributor justifications for universe generation.
+- **Data anonymization:** in-house package for enterprise data anonymization and redaction.
+
+**AI Training Consultant** · 03/2025 – Present (concurrent)  
+Develop PhD-level STEM and research datasets for training LLMs on rigorous scientific work.
+
+**Queue Manager** · 10/2023 – 03/2025  
+Led multiple STEM reasoning-data projects.
+
+### ThinkCX Inc., Vancouver, BC, Canada · 02/2023 – 12/2024
+**Data Scientist / Data Engineer (AWS Certified)**  
+Designed and built a population-wide wireless churn prediction solution.
+
+### Signify (Philips Lighting) Research North America, Burlington, MA, USA · 05/2022 – 08/2022
+**Machine Learning Research Intern**
+
+### Boston University, Boston, MA, USA · 09/2017 – 03/2023
+**Research Fellow**
+- Published six first-author research articles in journals including *Nano Letters*, *ACS Nano* and *Advanced Functional Materials*.
+- Developed **SpecSmartDecov**, a MATLAB package for automated high-throughput analysis of optical spectra.
+
+### Oak Ridge National Laboratory, Oak Ridge, TN, USA · 10/2021 – 11/2022
+**Visiting Researcher, Center for Nanophase Materials Sciences (CNMS)**
+
+### University of British Columbia, Vancouver, BC, Canada · 01/2015 – 04/2017
+**Research Assistant**  
+Dopant diffusion in strained SiGe heterojunction bipolar transistors (HBTs).
 
 ---
 
-## 💰 Selected Academic Funding
+## Selected Publications
 
-- **NSF CAREER** – *Deciphering 2-Dimensional, Crystal-Mediated, Surface-Enhanced Raman Scattering for Quantitative Analysis*  
-  [https://app.dimensions.ai/details/grant/grant.8966022](https://app.dimensions.ai/details/grant/grant.8966022)  
-  *2020–2025*
+\* equal contribution · † corresponding author
 
-- **NSF ENG** – *Graphene Plasmonic Nanostructures for Terahertz Light Emission*  
-  [https://app.dimensions.ai/details/grant/grant.970547](https://app.dimensions.ai/details/grant/grant.970547)  
-  *2021–2024*
+**AI and evaluation**
 
+1. Guangze Luo\*, **Weijun Luo**\*†, et al. "AI4Sci-Bench: End-to-End Science Tasks for AI Agents." [arXiv:2612.13502](https://arxiv.org/abs/2612.13502) (2026).
+2. **Weijun Luo**, et al. "Maintaining Benchmarks Against Increasingly Capable Agents: Detection and Remediation of Unearned Passes." [arXiv:2609.34262](https://arxiv.org/abs/2609.34262) (2026).
+3. Renxiong Wang, …, **Weijun Luo**, et al. "FEAL: The First Exam for Agentic Laboratories." [arXiv:2612.25628](https://arxiv.org/abs/2612.25628) (2026).
+
+**Materials science and spectroscopy**
+
+1. **Weijun Luo**, et al. "Improving Strain-Localized GaSe Single Photon Emitters with Electrical Doping." *Nano Letters* 23, no. 21 (2023): 9740–9747.
+2. **Weijun Luo**, et al. "Imaging Strain-Localized Single-Photon Emitters in Layered GaSe below the Diffraction Limit." *ACS Nano* (2023).
+3. **Weijun Luo**, et al. "Deterministic Localization of Strain-Induced Single-Photon Emitters in Multilayer GaSe." *ACS Photonics* 10, no. 8 (2023): 2530–2539.
+4. Qishuo Tan, **Weijun Luo**, et al. "Charge-Transfer-Enhanced d–d Emission in Antiferromagnetic NiPS3." *Applied Physics Reviews* 9, no. 4 (2022): 041406.
+5. Zhuofa Chen\*, **Weijun Luo**\*, et al. "Charge Separation in Monolayer WSe2 by Strain Engineering: Implications for Strain-Induced Diode Action." *ACS Applied Nano Materials* 5, no. 10 (2022): 15095–15101.
+6. **Weijun Luo**, et al. "Excitation-Dependent Anisotropic Raman Response of Atomically Thin Pentagonal PdSe2." *ACS Physical Chemistry Au* 2, no. 6 (2022): 482–489.
+7. **Weijun Luo**, et al. "Anisotropic Phonon Response of Few-Layer PdSe2 under Uniaxial Strain." *Advanced Functional Materials* 30, no. 35 (2020): 2003215.
+8. Tianshu Li, **Weijun Luo**, et al. "Probing the Domain Architecture in 2D α-Mo2C via Polarized Raman Spectroscopy." *Advanced Materials* 31, no. 8 (2019): 1807160.
+9. **Weijun Luo**, et al. "Thermal Sublimation: A Scalable and Controllable Thinning Method for the Fabrication of Few-Layer Black Phosphorus." *Nanotechnology* 28, no. 28 (2017): 285301.
+
+Full list on [Google Scholar](https://scholar.google.ca/citations?user=-ws6WvsAAAAJ&hl=en).
 
 ---
 
-## 🏅 Selected Awards
+## Selected Conference Talks
 
-- CNMS User Awards, ORNL (2020, 2022, 2023)  
-- Molecular Foundry User Award, LBNL (2019)  
+1. "Electrically Tunable Brightness and Single-Photon Purity in Multilayer GaSe." **CLEO (Conference on Lasers and Electro-Optics), 2023**
+2. "Voltage-Controlled GaSe Single-Photon Emitters." **American Physical Society (APS) Meeting, 2023**
+3. "Near-Deterministic Generation of Defect-Related Emitters in GaSe." **APS Meeting, 2022**
+4. "Probing the Anisotropic Raman Response of Atomically Thin Pentagonal PdSe2 with 13 Excitation Wavelengths." **American Chemical Society (ACS) Meeting, 2022**
+5. "Thermal Sublimation: A Scalable and Controllable Thinning Method for the Fabrication of Few-Layer Black Phosphorus." **Materials Research Society (MRS) Meeting, 2016**
+
+---
+
+## Education
+
+**Georgia Institute of Technology**, Atlanta, GA, USA  
+*M.S., Computer Science (Artificial Intelligence specialization)* · 09/2024 – 08/2026
+
+**Boston University**, Boston, MA, USA  
+*Ph.D., Physical Chemistry* · 09/2017 – 05/2023
+
+**University of British Columbia**, Vancouver, BC, Canada  
+*M.A.Sc., Materials Engineering* · 01/2015 – 05/2017
+
+**Fudan University**, Shanghai, China  
+*B.Sc., Applied Physics* · 09/2009 – 07/2013
+
+---
+
+## Selected Funded Research Projects
+
+- **NSF CAREER:** *Deciphering 2-Dimensional, Crystal-Mediated, Surface-Enhanced Raman Scattering for Quantitative Analysis* ([award details](https://app.dimensions.ai/details/grant/grant.8966022)), 2020–2025
+- **NSF ENG:** *Graphene Plasmonic Nanostructures for Terahertz Light Emission* ([award details](https://app.dimensions.ai/details/grant/grant.970547)), 2021–2024
+
+---
+
+## Awards and Recognition
+
+- CNMS User Awards, Oak Ridge National Laboratory (2020, 2022, 2023)
+- Molecular Foundry User Award, Lawrence Berkeley National Laboratory (2019)
 - Gold Medal, China Adolescents Science and Technology Innovation Contest (CASTIC), 2007
