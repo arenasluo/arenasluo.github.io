@@ -9,7 +9,7 @@ Toronto, ON, Canada
 
 ## About
 
-I am an Applied ML Engineer at Scale AI. I build benchmarks, verifiers and evaluation infrastructure that test whether frontier AI agents can do real scientific and professional work, and whether their reported results were actually earned.
+I am an Applied ML Engineer on Scale AI's Enterprise ML team. I build benchmarks, verifiers and evaluation infrastructure that test whether frontier AI agents can do real scientific and professional work, and whether their reported results were actually earned.
 
 My work spans three areas:
 
@@ -17,7 +17,7 @@ My work spans three areas:
 - **Agent evaluation and benchmark integrity:** process verification, reward-hacking detection and benchmark repair.
 - **Reliable AI in production:** automated quality control, failure-mode analysis and data-quality evaluation at scale.
 
-Before moving into AI, I earned a Ph.D. in Physical Chemistry at Boston University, where I studied 2D materials, optical spectroscopy and quantum emitters. I was also a visiting researcher at Oak Ridge National Laboratory.
+Before Scale AI, I worked in industry as a data scientist and data engineer at ThinkCX, building prediction products and data pipelines, and as a machine learning research intern at Signify (Philips Lighting) Research North America. I earned a Ph.D. in Physical Chemistry at Boston University, where I studied 2D materials, optical spectroscopy and quantum emitters, and was a visiting researcher at Oak Ridge National Laboratory.
 
 ---
 
@@ -63,10 +63,13 @@ Before moving into AI, I earned a Ph.D. in Physical Chemistry at Boston Universi
 | 09/2026 | [Who Grades the Graders?](https://labs.scale.com/blog/verifier-design-for-cua) verifier design for computer-use agents (co-author) |
 | 09/2026 | [SWE-Bench Pro V2](https://labs.scale.com/blog/swe-bench-pro-v2) refresh (contributor; AutoPatcher) |
 | 09/2026 | [Maintaining Benchmarks Against Increasingly Capable Agents](https://arxiv.org/abs/2609.34262) on arXiv (first author) |
+| 12/2026 | Moved to Enterprise ML as Applied ML Engineer |
 | 12/2026 | [AI4Sci-Bench](https://arxiv.org/abs/2612.13502) on arXiv, with public [GitHub](https://github.com/scaleapi/ai4sci-benchmark-public) and [Hugging Face](https://huggingface.co/datasets/ScaleAI/AI4SCI-bench) releases (co-first and corresponding author) |
 | 12/2026 | [FEAL: The First Exam for Agentic Laboratories](https://arxiv.org/abs/2612.25628) on arXiv (co-author) |
 
-**Applied ML Engineer, GenAI Applied ML** · 01/2026 – Present  
+**Applied ML Engineer, Enterprise ML** · 12/2026 – Present
+
+**Applied ML Engineer, GenAI Applied ML** · 01/2026 – 11/2026  
 Research and engineering on agent evaluation, data-quality evaluation, failure-mode analysis and autonomous quality control. In addition to the projects above:
 - **Lighthouse / Insights platform:** major developer of Scale's platform for benchmark and delivery-data analysis; led failure-mode analysis.
 - **AgenticDQ:** major developer of a platform that generates quality checks for production queues, on demand and automatically.
@@ -88,6 +91,8 @@ Designed and built a population-wide wireless churn prediction solution.
 
 ### Signify (Philips Lighting) Research North America, Burlington, MA, USA · 05/2022 – 08/2022
 **Machine Learning Research Intern**
+- Analyzed daily IoT data from a luxury hotel in Singapore to understand guest behavior, for the Philips Dynalite building-management system.
+- Built a Python package for the Dynalite service package. It passed internal and external review and was delivered to stakeholders.
 
 ### Boston University, Boston, MA, USA · 09/2017 – 03/2023
 **Research Fellow**
