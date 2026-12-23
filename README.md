@@ -9,7 +9,7 @@ Toronto, ON, Canada
 
 ## About
 
-I am an Applied ML Engineer on Scale AI's Enterprise ML team. I build benchmarks, verifiers and evaluation infrastructure that test whether frontier AI agents can do real scientific and professional work, and whether their reported results were actually earned.
+I am an Applied ML Engineer on Scale AI's Enterprise ML team. I am an interdisciplinary AI researcher and engineer with extensive industry experience in scientific R&D, data engineering, applied machine learning, and research leadership.
 
 My work spans three areas:
 
@@ -17,7 +17,6 @@ My work spans three areas:
 - **Agent evaluation and benchmark integrity:** process verification, reward-hacking detection and benchmark repair.
 - **Reliable AI in production:** automated quality control, failure-mode analysis and data-quality evaluation at scale.
 
-Before Scale AI, I worked as a senior data engineer at ThinkCX (Now OpenSignal), building time-series prediction products and data pipelines, and as a machine learning research intern at Philips Lighting (Now Signify) Research North America. I earned a Ph.D. in Physical Chemistry at Boston University, where I studied optical spectroscopy, quantum emitters and density function theory (DFT) simulations, and was a visiting researcher at Oak Ridge National Laboratory.
 
 ---
 
